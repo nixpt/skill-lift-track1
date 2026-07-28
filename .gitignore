@@ -1,0 +1,24 @@
+# dejavue (rebuildable)
+.dejavue/fts.db
+.dejavue/*.tmp
+.dejavue/.first-use
+.dejavue/ingested.lock
+.dejavue/.locks/
+
+# local eval / tooling noise
+jobs/
+.joker/
+__pycache__/
+*.pyc
+.DS_Store
+
+# dejavue: local-only artifacts
+.dejavue/fts.db
+.dejavue/*.tmp
+.dejavue/.first-use
+.dejavue/ingested.lock
+.dejavue/.locks/
+.dejavue/embeddings.jsonl
+.dejavue/embedder_circuit.json
+.dejavue/timeline.jsonl.bak-*
+
